@@ -1313,6 +1313,10 @@ html[data-v="salva"] :is([data-t="cta_top"],.yo-cta)::before{content:"";flex:non
 /* en el móvil, los dos botones no empujan la portada: se recoge el hueco de alrededor */
 @media (max-width:599px){[data-para="salva"] .yo{margin-top:14px}.modos{margin-top:10px}[data-para="salva"] .or{margin-top:-10px}}
 @media (prefers-reduced-motion:reduce){.il-onda,.il-pin,.il-punto,.il-sat,.il-sat::after,.forma.luz{animation:none}.il-sat{transform:translateX(var(--rx))}.il-onda{opacity:.5;transform:scale(.8)}.il-onda + .il-onda{display:none}}
+
+/* «2 de 4 sesiones» (23 dic): la barra de la pieza «Esta semana» se queda en la mitad; en «Impacto», que no cambia, son 3 de 4 */
+@keyframes fx-llena2{0%,5%{transform:scaleX(.25)} 30%,100%{transform:scaleX(.5)}}
+.fx-barra.fx-mitad i{transform:scaleX(.5);animation-name:fx-llena2}
 </style>
 </head>
 <body>
@@ -1354,11 +1358,11 @@ html[data-v="salva"] :is([data-t="cta_top"],.yo-cta)::before{content:"";flex:non
   <div class="or or2" data-or="doble">
     <div class="or-mundo" aria-hidden="true">
       <i class="or-anillo"></i><i class="or-anillo dos"></i>
-      <div class="des-tel or-tel"><i class="mv-esc-luz"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g mv-tras"></i><div class="mv-cara"><div class="mv-pant"><div class="av-p act"><div class="av-top"><b>SALVA</b><span>Laura</span><em>Semana 7 de 10</em></div><div class="av-cu"><h3>Hola, Laura</h3><div class="fx fx-sem"><small>Tu semana</small><b>3 de 4 hechas</b>
-  <ol><li class="h" style="--j:0"><span>21</span>L</li><li class="h" style="--j:1"><span>22</span>M</li><li><span>23</span>X</li><li class="h" style="--j:2"><span>24</span>J</li><li><span>25</span>V</li><li class="on"><span>26</span>S</li><li><span>27</span>D</li></ol></div><h3>¿Qué haces hoy?</h3><div class="fx fx-hoy"><small>Siguiente</small><b>Pierna y glúteo</b><p><em class="fx-chip r">Rojo</em> 70 min</p></div><div class="fx fx-plan"><small>Mi plan · semana 7 de 10</small>
-  <ul><li><i>S1</i>Pierna y glúteo<em class="fx-chip r">Rojo</em></li><li><i>S2</i>Carrera suave<em class="fx-chip v">Verde</em></li><li><i>S3</i>Estaciones de HYROX<em class="fx-chip a">Ámbar</em></li><li><i>S4</i>Intervalos<em class="fx-chip r">Rojo</em></li></ul></div></div><div class="av-tabs"><i class="on">Entreno</i><i>Mi plan</i><i>Mensajes</i><i>Comunidad</i><i>Progreso</i></div></div></div><i class="mv-brillo"></i></div></div>
+      <div class="des-tel or-tel"><i class="mv-esc-luz"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g mv-tras"></i><div class="mv-cara"><div class="mv-pant"><div class="av-p act"><div class="av-top"><b>SALVA</b><span>Laura</span><em>Semana 7 de 10</em></div><div class="av-cu"><h3>Hola, Laura</h3><div class="fx fx-sem"><small>Tu semana</small><b>2 de 4 hechas</b>
+  <ol><li class="h" style="--j:0"><span>21</span>L</li><li class="h" style="--j:1"><span>22</span>M</li><li class="on"><span>23</span>X</li><li><span>24</span>J</li><li><span>25</span>V</li><li><span>26</span>S</li><li><span>27</span>D</li></ol></div><h3>¿Qué haces hoy?</h3><div class="fx fx-hoy"><small>Siguiente</small><b>Pierna y glúteo</b><p><em class="fx-chip r">Rojo</em> 70 min</p></div><div class="fx fx-plan"><small>Mi plan · semana 7 de 10</small>
+  <ul><li><i>S1</i>Pierna y glúteo<em class="fx-chip r">Rojo</em></li><li><i>S2</i>Carrera · series<em class="fx-chip r">Rojo</em></li><li><i>S3</i>Tren superior y core<em class="fx-chip v">Verde</em></li><li><i>S4</i>Estaciones de HYROX<em class="fx-chip a">Ámbar</em></li></ul></div></div><div class="av-tabs"><i class="on">Entreno</i><i>Mi plan</i><i>Mensajes</i><i>Comunidad</i><i>Progreso</i></div></div></div><i class="mv-brillo"></i></div></div>
       <div class="or-f" style="--q:0;--y:-5;--i:0"><div><div class="fx fx-hoy"><small>Siguiente</small><b>Pierna y glúteo</b><p><em class="fx-chip r">Rojo</em> 70 min</p></div></div></div>
-      <div class="or-f" style="--q:72;--y:3.6;--i:1"><div><div class="fx fx-serie"><small>Hip thrust · serie 2 de 3</small>
+      <div class="or-f" style="--q:72;--y:3.6;--i:1"><div><div class="fx fx-serie"><small>Hip thrust · serie 2 de 4</small>
   <div class="fx-caj"><span><i>kg</i><em class="fx-n"></em></span><span><i>reps</i><em>8</em></span></div>
   <div class="fx-rir"><i>0</i><i>1</i><i>2</i><i>3</i><i>4+</i></div>
   <div class="fx-btn"><span>Guardar serie 2</span><span>Guardada</span></div></div></div></div>
@@ -1366,16 +1370,16 @@ html[data-v="salva"] :is([data-t="cta_top"],.yo-cta)::before{content:"";flex:non
   <svg viewBox="0 0 200 72" aria-hidden="true"><path class="ar" d="M4 60 42 52 80 46 118 34 156 26 196 10V72H4Z"/><path class="li" pathLength="1" d="M4 60 42 52 80 46 118 34 156 26 196 10"/><circle cx="196" cy="10" r="5"/></svg>
   <p><span>Hace 6 semanas: 60 kg</span><strong>80 kg</strong></p></div></div></div>
       <div class="or-f" style="--q:216;--y:6;--i:3"><div><div class="fx fx-msj"><span class="fx-av">S</span><div><small>Salva · ayer</small><p>Top, buenas series 🔥 Agrégale una pausa arriba</p></div></div></div></div>
-      <div class="or-f" style="--q:288;--y:-7.4;--i:4"><div><div class="fx fx-sem"><small>Tu semana</small><b>3 de 4 hechas</b>
-  <ol><li class="h" style="--j:0"><span>21</span>L</li><li class="h" style="--j:1"><span>22</span>M</li><li><span>23</span>X</li><li class="h" style="--j:2"><span>24</span>J</li><li><span>25</span>V</li><li class="on"><span>26</span>S</li><li><span>27</span>D</li></ol></div></div></div>
+      <div class="or-f" style="--q:288;--y:-7.4;--i:4"><div><div class="fx fx-sem"><small>Tu semana</small><b>2 de 4 hechas</b>
+  <ol><li class="h" style="--j:0"><span>21</span>L</li><li class="h" style="--j:1"><span>22</span>M</li><li class="on"><span>23</span>X</li><li><span>24</span>J</li><li><span>25</span>V</li><li><span>26</span>S</li><li><span>27</span>D</li></ol></div></div></div>
       <div class="or-f ext" data-dir="-.6" style="--q:20;--y:6.2;--i:5"><div><div class="fx fx-hx"><small>HYROX · estaciones</small>
   <ul><li style="--j:0">SkiErg 1.000 m<i>4:52</i></li><li style="--j:1">Trineo de empuje<i>2:10</i></li><li style="--j:2">Wall balls<i>5:31</i></li></ul></div></div></div>
       <div class="or-f ext" data-dir="-.6" style="--q:92;--y:-8.2;--i:6"><div><div class="fx fx-mapa"><small>Hoy trabajas</small><b>Glúteo y pierna</b><div data-mapa></div></div></div></div>
       <div class="or-f ext" data-dir="-.6" style="--q:164;--y:5.6;--i:7"><div><div class="fx fx-plan"><small>Mi plan · semana 7 de 10</small>
-  <ul><li><i>S1</i>Pierna y glúteo<em class="fx-chip r">Rojo</em></li><li><i>S2</i>Carrera suave<em class="fx-chip v">Verde</em></li><li><i>S3</i>Estaciones de HYROX<em class="fx-chip a">Ámbar</em></li><li><i>S4</i>Intervalos<em class="fx-chip r">Rojo</em></li></ul></div></div></div>
+  <ul><li><i>S1</i>Pierna y glúteo<em class="fx-chip r">Rojo</em></li><li><i>S2</i>Carrera · series<em class="fx-chip r">Rojo</em></li><li><i>S3</i>Tren superior y core<em class="fx-chip v">Verde</em></li><li><i>S4</i>Estaciones de HYROX<em class="fx-chip a">Ámbar</em></li></ul></div></div></div>
       <div class="or-f ext" data-dir="-.6" style="--q:236;--y:-8.6;--i:8"><div><div class="fx fx-plan"><small>Sesión 1 · <em class="fx-chip r">Rojo</em> 70 min</small>
-  <ul><li><i>1</i>Hip thrust<span>3 × 8</span></li><li><i>2</i>Sentadilla búlgara<span>3 × 10</span></li><li><i>3</i>Prensa<span>3 × 12</span></li></ul></div></div></div>
-      <div class="or-f ext" data-dir="-.6" style="--q:308;--y:1.2;--i:9"><div><div class="fx fx-prog"><small>Esta semana</small><b>3 de 4 sesiones</b><div class="fx-barra"><i></i></div></div></div></div>
+  <ul><li><i>1</i>Hip thrust<span>4 × 8</span></li><li><i>2</i>Sentadilla<span>4 × 6</span></li><li><i>3</i>Peso muerto rumano<span>3 × 8</span></li></ul></div></div></div>
+      <div class="or-f ext" data-dir="-.6" style="--q:308;--y:1.2;--i:9"><div><div class="fx fx-prog"><small>Esta semana</small><b>2 de 4 sesiones</b><div class="fx-barra fx-mitad"><i></i></div></div></div></div>
     </div>
     <p class="or-pista" aria-hidden="true"><i></i>Arrastra para girarlo</p>
   </div>
@@ -1636,9 +1640,9 @@ html[data-v="salva"] :is([data-t="cta_top"],.yo-cta)::before{content:"";flex:non
         <button type="button" class="btn btn-p gran-btn" data-apd-abre>Abrir la app de ejemplo</button>
         <p class="im-nota">Con una persona inventada. Se mira, no se guarda nada.</p>
       </div>
-      <div class="gran-esc" aria-hidden="true"><div class="des-tel gran-movil"><i class="mv-esc-luz"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g mv-tras"></i><div class="mv-cara"><div class="mv-pant"><div class="av-p act"><div class="av-top"><b>SALVA</b><span>Laura</span><em>Semana 7 de 10</em></div><div class="av-cu"><h3>Hola, Laura</h3><div class="fx fx-sem"><small>Tu semana</small><b>3 de 4 hechas</b>
-  <ol><li class="h" style="--j:0"><span>21</span>L</li><li class="h" style="--j:1"><span>22</span>M</li><li><span>23</span>X</li><li class="h" style="--j:2"><span>24</span>J</li><li><span>25</span>V</li><li class="on"><span>26</span>S</li><li><span>27</span>D</li></ol></div><h3>¿Qué haces hoy?</h3><div class="fx fx-hoy"><small>Siguiente</small><b>Pierna y glúteo</b><p><em class="fx-chip r">Rojo</em> 70 min</p></div><div class="fx fx-plan"><small>Mi plan · semana 7 de 10</small>
-  <ul><li><i>S1</i>Pierna y glúteo<em class="fx-chip r">Rojo</em></li><li><i>S2</i>Carrera suave<em class="fx-chip v">Verde</em></li><li><i>S3</i>Estaciones de HYROX<em class="fx-chip a">Ámbar</em></li><li><i>S4</i>Intervalos<em class="fx-chip r">Rojo</em></li></ul></div></div><div class="av-tabs"><i class="on">Entreno</i><i>Mi plan</i><i>Mensajes</i><i>Comunidad</i><i>Progreso</i></div></div></div><i class="mv-brillo"></i></div></div><i class="gran-toque"></i></div>
+      <div class="gran-esc" aria-hidden="true"><div class="des-tel gran-movil"><i class="mv-esc-luz"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g"></i><i class="mv-g mv-tras"></i><div class="mv-cara"><div class="mv-pant"><div class="av-p act"><div class="av-top"><b>SALVA</b><span>Laura</span><em>Semana 7 de 10</em></div><div class="av-cu"><h3>Hola, Laura</h3><div class="fx fx-sem"><small>Tu semana</small><b>2 de 4 hechas</b>
+  <ol><li class="h" style="--j:0"><span>21</span>L</li><li class="h" style="--j:1"><span>22</span>M</li><li class="on"><span>23</span>X</li><li><span>24</span>J</li><li><span>25</span>V</li><li><span>26</span>S</li><li><span>27</span>D</li></ol></div><h3>¿Qué haces hoy?</h3><div class="fx fx-hoy"><small>Siguiente</small><b>Pierna y glúteo</b><p><em class="fx-chip r">Rojo</em> 70 min</p></div><div class="fx fx-plan"><small>Mi plan · semana 7 de 10</small>
+  <ul><li><i>S1</i>Pierna y glúteo<em class="fx-chip r">Rojo</em></li><li><i>S2</i>Carrera · series<em class="fx-chip r">Rojo</em></li><li><i>S3</i>Tren superior y core<em class="fx-chip v">Verde</em></li><li><i>S4</i>Estaciones de HYROX<em class="fx-chip a">Ámbar</em></li></ul></div></div><div class="av-tabs"><i class="on">Entreno</i><i>Mi plan</i><i>Mensajes</i><i>Comunidad</i><i>Progreso</i></div></div></div><i class="mv-brillo"></i></div></div><i class="gran-toque"></i></div>
     </div>
   </div>
   <div class="wrap">
@@ -2945,18 +2949,18 @@ html[data-v="salva"] :is([data-t="cta_top"],.yo-cta)::before{content:"";flex:non
     'Se abre aquí mismo, con un ejemplo': 'Opens right here, with an example',
     'Fuerza': 'Strength', 'Clases': 'Classes',
     /* las piezas de la app */
-    'Semana 7 de 10': 'Week 7 of 10', 'Hola, Laura': 'Hi, Laura', 'Tu semana': 'Your week', '3 de 4 hechas': '3 of 4 done',
+    'Semana 7 de 10': 'Week 7 of 10', 'Hola, Laura': 'Hi, Laura', 'Tu semana': 'Your week', '2 de 4 hechas': '2 of 4 done',
     'L': 'M', 'M': 'T', 'X': 'W', 'J': 'T', 'V': 'F', 'S': 'S', 'D': 'S',
     '¿Qué haces hoy?': 'What are you doing today?', 'Siguiente': 'Next', 'Pierna y glúteo': 'Legs and glutes',
     'Rojo': 'Red', 'Verde': 'Green', 'Ámbar': 'Amber', 'Mi plan · semana 7 de 10': 'My plan · week 7 of 10',
-    'Carrera suave': 'Easy run', 'Estaciones de HYROX': 'HYROX stations', 'Intervalos': 'Intervals',
+    'Carrera · series': 'Running · intervals', 'Tren superior y core': 'Upper body and core', 'Estaciones de HYROX': 'HYROX stations',
     'Entreno': 'Training', 'Mi plan': 'My plan', 'Mensajes': 'Messages', 'Comunidad': 'Community', 'Progreso': 'Progress',
-    'Hip thrust · serie 2 de 3': 'Hip thrust · set 2 of 3', 'Guardar serie 2': 'Save set 2', 'Guardada': 'Saved',
+    'Hip thrust · serie 2 de 4': 'Hip thrust · set 2 of 4', 'Guardar serie 2': 'Save set 2', 'Guardada': 'Saved',
     'Tus cargas · hip thrust': 'Your loads · hip thrust', 'Hace 6 semanas: 60 kg': '6 weeks ago: 60 kg', 'Salva · ayer': 'Salva · yesterday',
     'Top, buenas series 🔥 Agrégale una pausa arriba': 'Nice, solid sets 🔥 Add a pause at the top',
     'HYROX · estaciones': 'HYROX · stations', 'SkiErg 1.000 m': 'SkiErg 1,000 m', 'Trineo de empuje': 'Sled push',
     'Hoy trabajas': 'Today you work', 'Glúteo y pierna': 'Glutes and legs', 'Sesión 1 ·': 'Session 1 ·',
-    'Sentadilla búlgara': 'Bulgarian split squat', 'Prensa': 'Leg press', 'Esta semana': 'This week', '3 de 4 sesiones': '3 of 4 sessions',
+    'Sentadilla': 'Squat', 'Peso muerto rumano': 'Romanian deadlift', 'Esta semana': 'This week', '2 de 4 sesiones': '2 of 4 sessions',
     /* el bloque de Salva y las dos formas de entrenar */
     'Entrenador personal · Madrid': 'Personal trainer · Madrid', 'Quién hay detrás': 'Who’s behind it',
     'Salvador Martínez, entrenador personal, en el gimnasio': 'Salvador Martínez, personal trainer, at the gym',
